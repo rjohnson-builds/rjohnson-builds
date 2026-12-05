@@ -2,7 +2,7 @@ Hi
 
 I co-own a small real estate business, and a rental portfolio in Idaho. I'm not a developer, but I run the back office with a team of six Grok Bot agents.
 
-**What I've built:** [A six-agent back office on Grok Bot](https://cursor.com/canvas/store-e3c6de11-1f32-47e8-aa50-2b6a61d1f1ab/5c8b6322-9500-4fcc-b67e-1116b7ac4018)
+**What I've built:** [A six-agent back office on Grok Bot]([https://six-agent-back-office-on-grok-bot-4qyu.pages.grok.bot/))
 
 - A chief of staff agent that keeps one agenda, runs daily briefs, and audits the other agents weekly
 - Two bookkeeping agents, one per company, kept strictly separate
